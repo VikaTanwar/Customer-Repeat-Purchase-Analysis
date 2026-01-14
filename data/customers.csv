@@ -1,0 +1,1001 @@
+customer_id,signup_date,city,age,signup_source
+1,2025-01-01,Faridabad,29,Google Ads
+2,2025-01-02,Ghaziabad,53,Instagram
+3,2025-01-03,Noida,21,Referral
+4,2025-01-04,Ghaziabad,22,Facebook Ads
+5,2025-01-05,Ghaziabad,54,Organic
+6,2025-01-06,Gurugram,25,Instagram
+7,2025-01-07,Noida,59,Referral
+8,2025-01-08,Noida,45,Organic
+9,2025-01-09,Noida,48,Organic
+10,2025-01-10,Ghaziabad,26,Instagram
+11,2025-01-11,Faridabad,46,Google Ads
+12,2025-01-12,Noida,31,Instagram
+13,2025-01-13,Ghaziabad,57,Referral
+14,2025-01-14,Gurugram,58,Organic
+15,2025-01-15,Faridabad,39,Instagram
+16,2025-01-16,Gurugram,28,Google Ads
+17,2025-01-17,Faridabad,40,Instagram
+18,2025-01-18,Ghaziabad,18,Facebook Ads
+19,2025-01-19,Delhi,54,Google Ads
+20,2025-01-20,Faridabad,38,Referral
+21,2025-01-21,Gurugram,43,Organic
+22,2025-01-22,Ghaziabad,53,Instagram
+23,2025-01-23,Faridabad,40,Google Ads
+24,2025-01-24,Delhi,18,Facebook Ads
+25,2025-01-25,Delhi,57,Google Ads
+26,2025-01-26,Noida,32,Facebook Ads
+27,2025-01-27,Noida,38,Referral
+28,2025-01-28,Gurugram,26,Organic
+29,2025-01-29,Faridabad,26,Referral
+30,2025-01-30,Faridabad,27,Instagram
+31,2025-01-31,Noida,43,Google Ads
+32,2025-02-01,Faridabad,58,Facebook Ads
+33,2025-02-02,Faridabad,52,Facebook Ads
+34,2025-02-03,Delhi,42,Google Ads
+35,2025-02-04,Noida,43,Google Ads
+36,2025-02-05,Ghaziabad,28,Instagram
+37,2025-02-06,Noida,55,Referral
+38,2025-02-07,Ghaziabad,19,Facebook Ads
+39,2025-02-08,Delhi,24,Instagram
+40,2025-02-09,Gurugram,35,Referral
+41,2025-02-10,Faridabad,44,Instagram
+42,2025-02-11,Delhi,51,Facebook Ads
+43,2025-02-12,Faridabad,44,Google Ads
+44,2025-02-13,Gurugram,34,Google Ads
+45,2025-02-14,Gurugram,41,Referral
+46,2025-02-15,Delhi,42,Organic
+47,2025-02-16,Gurugram,24,Referral
+48,2025-02-17,Ghaziabad,23,Organic
+49,2025-02-18,Gurugram,41,Instagram
+50,2025-02-19,Faridabad,50,Instagram
+51,2025-02-20,Faridabad,46,Facebook Ads
+52,2025-02-21,Faridabad,39,Organic
+53,2025-02-22,Faridabad,43,Facebook Ads
+54,2025-02-23,Ghaziabad,45,Google Ads
+55,2025-02-24,Noida,38,Organic
+56,2025-02-25,Delhi,24,Referral
+57,2025-02-26,Faridabad,34,Google Ads
+58,2025-02-27,Gurugram,37,Google Ads
+59,2025-02-28,Faridabad,58,Referral
+60,2025-03-01,Gurugram,37,Google Ads
+61,2025-03-02,Gurugram,39,Organic
+62,2025-03-03,Faridabad,45,Facebook Ads
+63,2025-03-04,Ghaziabad,57,Google Ads
+64,2025-03-05,Gurugram,24,Organic
+65,2025-03-06,Gurugram,18,Instagram
+66,2025-03-07,Faridabad,49,Organic
+67,2025-03-08,Gurugram,30,Facebook Ads
+68,2025-03-09,Gurugram,47,Organic
+69,2025-03-10,Faridabad,40,Referral
+70,2025-03-11,Faridabad,36,Facebook Ads
+71,2025-03-12,Delhi,49,Instagram
+72,2025-03-13,Ghaziabad,47,Referral
+73,2025-03-14,Ghaziabad,46,Organic
+74,2025-03-15,Gurugram,46,Facebook Ads
+75,2025-03-16,Ghaziabad,47,Instagram
+76,2025-03-17,Gurugram,33,Referral
+77,2025-03-18,Delhi,57,Instagram
+78,2025-03-19,Faridabad,36,Organic
+79,2025-03-20,Faridabad,35,Instagram
+80,2025-03-21,Faridabad,18,Google Ads
+81,2025-03-22,Ghaziabad,31,Referral
+82,2025-03-23,Delhi,19,Instagram
+83,2025-03-24,Ghaziabad,45,Organic
+84,2025-03-25,Ghaziabad,47,Organic
+85,2025-03-26,Delhi,55,Instagram
+86,2025-03-27,Delhi,21,Organic
+87,2025-03-28,Delhi,18,Facebook Ads
+88,2025-03-29,Delhi,25,Facebook Ads
+89,2025-03-30,Faridabad,46,Facebook Ads
+90,2025-03-31,Noida,56,Google Ads
+91,2025-04-01,Noida,20,Instagram
+92,2025-04-02,Delhi,49,Google Ads
+93,2025-04-03,Noida,27,Organic
+94,2025-04-04,Noida,27,Google Ads
+95,2025-04-05,Delhi,36,Organic
+96,2025-04-06,Noida,51,Organic
+97,2025-04-07,Ghaziabad,50,Referral
+98,2025-04-08,Gurugram,40,Facebook Ads
+99,2025-04-09,Gurugram,45,Organic
+100,2025-04-10,Delhi,49,Referral
+101,2025-04-11,Faridabad,24,Facebook Ads
+102,2025-04-12,Delhi,46,Organic
+103,2025-04-13,Faridabad,25,Organic
+104,2025-04-14,Gurugram,18,Google Ads
+105,2025-04-15,Delhi,20,Google Ads
+106,2025-04-16,Ghaziabad,41,Facebook Ads
+107,2025-04-17,Noida,40,Organic
+108,2025-04-18,Faridabad,25,Instagram
+109,2025-04-19,Noida,54,Google Ads
+110,2025-04-20,Noida,20,Facebook Ads
+111,2025-04-21,Delhi,50,Organic
+112,2025-04-22,Noida,45,Organic
+113,2025-04-23,Ghaziabad,25,Instagram
+114,2025-04-24,Noida,51,Facebook Ads
+115,2025-04-25,Delhi,52,Organic
+116,2025-04-26,Ghaziabad,49,Google Ads
+117,2025-04-27,Gurugram,41,Instagram
+118,2025-04-28,Noida,31,Facebook Ads
+119,2025-04-29,Delhi,49,Instagram
+120,2025-04-30,Gurugram,33,Google Ads
+121,2025-05-01,Gurugram,21,Facebook Ads
+122,2025-05-02,Faridabad,54,Instagram
+123,2025-05-03,Ghaziabad,38,Referral
+124,2025-05-04,Noida,31,Google Ads
+125,2025-05-05,Delhi,48,Google Ads
+126,2025-05-06,Faridabad,35,Google Ads
+127,2025-05-07,Ghaziabad,24,Referral
+128,2025-05-08,Faridabad,27,Referral
+129,2025-05-09,Ghaziabad,24,Organic
+130,2025-05-10,Ghaziabad,50,Instagram
+131,2025-05-11,Noida,40,Organic
+132,2025-05-12,Ghaziabad,38,Instagram
+133,2025-05-13,Faridabad,36,Referral
+134,2025-05-14,Ghaziabad,36,Referral
+135,2025-05-15,Noida,53,Organic
+136,2025-05-16,Noida,46,Facebook Ads
+137,2025-05-17,Faridabad,35,Organic
+138,2025-05-18,Gurugram,19,Instagram
+139,2025-05-19,Gurugram,18,Organic
+140,2025-05-20,Ghaziabad,22,Google Ads
+141,2025-05-21,Delhi,37,Instagram
+142,2025-05-22,Ghaziabad,28,Instagram
+143,2025-05-23,Faridabad,59,Facebook Ads
+144,2025-05-24,Faridabad,19,Referral
+145,2025-05-25,Faridabad,20,Instagram
+146,2025-05-26,Faridabad,40,Referral
+147,2025-05-27,Faridabad,29,Organic
+148,2025-05-28,Noida,37,Google Ads
+149,2025-05-29,Gurugram,22,Facebook Ads
+150,2025-05-30,Faridabad,54,Referral
+151,2025-05-31,Delhi,55,Instagram
+152,2025-06-01,Delhi,47,Referral
+153,2025-06-02,Delhi,26,Instagram
+154,2025-06-03,Delhi,51,Referral
+155,2025-06-04,Noida,52,Instagram
+156,2025-06-05,Delhi,39,Organic
+157,2025-06-06,Faridabad,41,Instagram
+158,2025-06-07,Ghaziabad,34,Instagram
+159,2025-06-08,Delhi,27,Google Ads
+160,2025-06-09,Noida,47,Instagram
+161,2025-06-10,Noida,40,Google Ads
+162,2025-06-11,Delhi,49,Facebook Ads
+163,2025-06-12,Ghaziabad,34,Google Ads
+164,2025-06-13,Delhi,34,Organic
+165,2025-06-14,Noida,31,Google Ads
+166,2025-06-15,Gurugram,26,Facebook Ads
+167,2025-06-16,Faridabad,57,Organic
+168,2025-06-17,Noida,19,Referral
+169,2025-06-18,Delhi,42,Referral
+170,2025-06-19,Faridabad,56,Google Ads
+171,2025-06-20,Delhi,26,Google Ads
+172,2025-06-21,Delhi,39,Facebook Ads
+173,2025-06-22,Gurugram,21,Facebook Ads
+174,2025-06-23,Faridabad,43,Instagram
+175,2025-06-24,Faridabad,46,Facebook Ads
+176,2025-06-25,Gurugram,51,Instagram
+177,2025-06-26,Noida,40,Organic
+178,2025-06-27,Delhi,54,Google Ads
+179,2025-06-28,Ghaziabad,28,Organic
+180,2025-06-29,Delhi,23,Facebook Ads
+181,2025-06-30,Delhi,35,Organic
+182,2025-07-01,Noida,38,Organic
+183,2025-07-02,Delhi,59,Organic
+184,2025-07-03,Gurugram,53,Facebook Ads
+185,2025-07-04,Gurugram,58,Organic
+186,2025-07-05,Faridabad,55,Instagram
+187,2025-07-06,Ghaziabad,51,Facebook Ads
+188,2025-07-07,Delhi,34,Organic
+189,2025-07-08,Delhi,54,Facebook Ads
+190,2025-07-09,Noida,42,Referral
+191,2025-07-10,Gurugram,55,Instagram
+192,2025-07-11,Ghaziabad,29,Organic
+193,2025-07-12,Faridabad,40,Referral
+194,2025-07-13,Gurugram,59,Referral
+195,2025-07-14,Faridabad,39,Facebook Ads
+196,2025-07-15,Noida,38,Referral
+197,2025-07-16,Noida,44,Instagram
+198,2025-07-17,Delhi,48,Instagram
+199,2025-07-18,Ghaziabad,23,Google Ads
+200,2025-07-19,Faridabad,44,Instagram
+201,2025-07-20,Gurugram,57,Referral
+202,2025-07-21,Noida,51,Instagram
+203,2025-07-22,Delhi,29,Facebook Ads
+204,2025-07-23,Delhi,24,Google Ads
+205,2025-07-24,Faridabad,27,Referral
+206,2025-07-25,Noida,34,Google Ads
+207,2025-07-26,Ghaziabad,43,Referral
+208,2025-07-27,Noida,38,Facebook Ads
+209,2025-07-28,Faridabad,45,Google Ads
+210,2025-07-29,Faridabad,19,Organic
+211,2025-07-30,Noida,18,Referral
+212,2025-07-31,Faridabad,53,Organic
+213,2025-08-01,Noida,43,Google Ads
+214,2025-08-02,Gurugram,46,Organic
+215,2025-08-03,Noida,38,Organic
+216,2025-08-04,Noida,28,Google Ads
+217,2025-08-05,Faridabad,57,Facebook Ads
+218,2025-08-06,Faridabad,28,Organic
+219,2025-08-07,Delhi,53,Organic
+220,2025-08-08,Delhi,56,Facebook Ads
+221,2025-08-09,Gurugram,57,Organic
+222,2025-08-10,Delhi,52,Organic
+223,2025-08-11,Noida,51,Organic
+224,2025-08-12,Faridabad,41,Instagram
+225,2025-08-13,Delhi,39,Facebook Ads
+226,2025-08-14,Delhi,22,Organic
+227,2025-08-15,Gurugram,50,Facebook Ads
+228,2025-08-16,Gurugram,53,Referral
+229,2025-08-17,Noida,37,Referral
+230,2025-08-18,Faridabad,36,Organic
+231,2025-08-19,Gurugram,52,Facebook Ads
+232,2025-08-20,Delhi,34,Facebook Ads
+233,2025-08-21,Faridabad,51,Facebook Ads
+234,2025-08-22,Faridabad,26,Instagram
+235,2025-08-23,Delhi,43,Referral
+236,2025-08-24,Gurugram,19,Facebook Ads
+237,2025-08-25,Delhi,26,Facebook Ads
+238,2025-08-26,Faridabad,26,Instagram
+239,2025-08-27,Ghaziabad,57,Instagram
+240,2025-08-28,Ghaziabad,34,Facebook Ads
+241,2025-08-29,Noida,18,Google Ads
+242,2025-08-30,Delhi,42,Facebook Ads
+243,2025-08-31,Delhi,57,Facebook Ads
+244,2025-09-01,Noida,59,Instagram
+245,2025-09-02,Noida,42,Instagram
+246,2025-09-03,Noida,56,Facebook Ads
+247,2025-09-04,Faridabad,52,Facebook Ads
+248,2025-09-05,Delhi,20,Facebook Ads
+249,2025-09-06,Faridabad,54,Instagram
+250,2025-09-07,Noida,47,Facebook Ads
+251,2025-09-08,Delhi,55,Facebook Ads
+252,2025-09-09,Faridabad,51,Organic
+253,2025-09-10,Faridabad,29,Google Ads
+254,2025-09-11,Noida,36,Referral
+255,2025-09-12,Delhi,54,Google Ads
+256,2025-09-13,Noida,34,Organic
+257,2025-09-14,Delhi,27,Referral
+258,2025-09-15,Ghaziabad,29,Facebook Ads
+259,2025-09-16,Gurugram,33,Organic
+260,2025-09-17,Gurugram,41,Facebook Ads
+261,2025-09-18,Gurugram,36,Instagram
+262,2025-09-19,Noida,25,Organic
+263,2025-09-20,Ghaziabad,48,Instagram
+264,2025-09-21,Delhi,38,Organic
+265,2025-09-22,Faridabad,34,Organic
+266,2025-09-23,Delhi,40,Instagram
+267,2025-09-24,Faridabad,54,Referral
+268,2025-09-25,Delhi,33,Google Ads
+269,2025-09-26,Ghaziabad,23,Facebook Ads
+270,2025-09-27,Faridabad,25,Organic
+271,2025-09-28,Noida,42,Facebook Ads
+272,2025-09-29,Delhi,35,Instagram
+273,2025-09-30,Delhi,42,Facebook Ads
+274,2025-10-01,Faridabad,29,Instagram
+275,2025-10-02,Noida,32,Facebook Ads
+276,2025-10-03,Noida,43,Google Ads
+277,2025-10-04,Ghaziabad,58,Google Ads
+278,2025-10-05,Noida,43,Google Ads
+279,2025-10-06,Noida,49,Google Ads
+280,2025-10-07,Noida,27,Google Ads
+281,2025-10-08,Gurugram,33,Google Ads
+282,2025-10-09,Ghaziabad,24,Instagram
+283,2025-10-10,Delhi,34,Organic
+284,2025-10-11,Faridabad,40,Facebook Ads
+285,2025-10-12,Delhi,43,Google Ads
+286,2025-10-13,Ghaziabad,38,Instagram
+287,2025-10-14,Faridabad,39,Instagram
+288,2025-10-15,Ghaziabad,24,Instagram
+289,2025-10-16,Noida,31,Organic
+290,2025-10-17,Faridabad,32,Facebook Ads
+291,2025-10-18,Noida,24,Organic
+292,2025-10-19,Delhi,26,Referral
+293,2025-10-20,Delhi,25,Instagram
+294,2025-10-21,Faridabad,40,Referral
+295,2025-10-22,Faridabad,46,Google Ads
+296,2025-10-23,Ghaziabad,35,Google Ads
+297,2025-10-24,Ghaziabad,48,Organic
+298,2025-10-25,Noida,47,Facebook Ads
+299,2025-10-26,Faridabad,56,Referral
+300,2025-10-27,Delhi,52,Facebook Ads
+301,2025-10-28,Ghaziabad,35,Organic
+302,2025-10-29,Ghaziabad,59,Google Ads
+303,2025-10-30,Delhi,56,Facebook Ads
+304,2025-10-31,Ghaziabad,34,Facebook Ads
+305,2025-11-01,Noida,31,Google Ads
+306,2025-11-02,Faridabad,48,Referral
+307,2025-11-03,Delhi,41,Google Ads
+308,2025-11-04,Faridabad,52,Facebook Ads
+309,2025-11-05,Ghaziabad,51,Referral
+310,2025-11-06,Ghaziabad,20,Referral
+311,2025-11-07,Delhi,54,Google Ads
+312,2025-11-08,Noida,57,Facebook Ads
+313,2025-11-09,Gurugram,43,Organic
+314,2025-11-10,Delhi,40,Facebook Ads
+315,2025-11-11,Gurugram,56,Instagram
+316,2025-11-12,Gurugram,32,Organic
+317,2025-11-13,Noida,21,Referral
+318,2025-11-14,Gurugram,46,Organic
+319,2025-11-15,Gurugram,39,Referral
+320,2025-11-16,Noida,42,Referral
+321,2025-11-17,Gurugram,30,Organic
+322,2025-11-18,Gurugram,35,Referral
+323,2025-11-19,Gurugram,50,Referral
+324,2025-11-20,Delhi,33,Instagram
+325,2025-11-21,Delhi,59,Facebook Ads
+326,2025-11-22,Delhi,19,Facebook Ads
+327,2025-11-23,Noida,52,Instagram
+328,2025-11-24,Ghaziabad,59,Organic
+329,2025-11-25,Gurugram,51,Google Ads
+330,2025-11-26,Gurugram,47,Google Ads
+331,2025-11-27,Noida,30,Google Ads
+332,2025-11-28,Gurugram,30,Instagram
+333,2025-11-29,Delhi,35,Instagram
+334,2025-11-30,Ghaziabad,49,Referral
+335,2025-12-01,Faridabad,49,Google Ads
+336,2025-12-02,Gurugram,52,Organic
+337,2025-12-03,Delhi,56,Organic
+338,2025-12-04,Faridabad,46,Google Ads
+339,2025-12-05,Ghaziabad,46,Google Ads
+340,2025-12-06,Faridabad,33,Google Ads
+341,2025-12-07,Delhi,27,Instagram
+342,2025-12-08,Faridabad,47,Instagram
+343,2025-12-09,Noida,42,Instagram
+344,2025-12-10,Faridabad,56,Facebook Ads
+345,2025-12-11,Gurugram,37,Organic
+346,2025-12-12,Gurugram,22,Organic
+347,2025-12-13,Noida,18,Referral
+348,2025-12-14,Delhi,47,Instagram
+349,2025-12-15,Gurugram,20,Facebook Ads
+350,2025-12-16,Ghaziabad,31,Facebook Ads
+351,2025-12-17,Gurugram,47,Organic
+352,2025-12-18,Gurugram,21,Instagram
+353,2025-12-19,Delhi,35,Referral
+354,2025-12-20,Faridabad,54,Instagram
+355,2025-12-21,Gurugram,42,Google Ads
+356,2025-12-22,Noida,18,Instagram
+357,2025-12-23,Faridabad,32,Google Ads
+358,2025-12-24,Ghaziabad,26,Google Ads
+359,2025-12-25,Delhi,32,Referral
+360,2025-12-26,Ghaziabad,41,Organic
+361,2025-12-27,Faridabad,21,Instagram
+362,2025-12-28,Faridabad,29,Google Ads
+363,2025-12-29,Faridabad,54,Instagram
+364,2025-12-30,Ghaziabad,54,Organic
+365,2025-12-31,Faridabad,23,Organic
+366,2026-01-01,Ghaziabad,56,Facebook Ads
+367,2026-01-02,Faridabad,41,Organic
+368,2026-01-03,Noida,28,Referral
+369,2026-01-04,Faridabad,30,Google Ads
+370,2026-01-05,Ghaziabad,51,Facebook Ads
+371,2026-01-06,Gurugram,42,Referral
+372,2026-01-07,Faridabad,24,Instagram
+373,2026-01-08,Gurugram,21,Google Ads
+374,2026-01-09,Noida,25,Organic
+375,2026-01-10,Delhi,37,Google Ads
+376,2026-01-11,Noida,46,Instagram
+377,2026-01-12,Faridabad,27,Facebook Ads
+378,2026-01-13,Gurugram,51,Facebook Ads
+379,2026-01-14,Gurugram,43,Facebook Ads
+380,2026-01-15,Ghaziabad,58,Organic
+381,2026-01-16,Gurugram,20,Referral
+382,2026-01-17,Ghaziabad,23,Referral
+383,2026-01-18,Delhi,22,Google Ads
+384,2026-01-19,Faridabad,22,Organic
+385,2026-01-20,Ghaziabad,40,Facebook Ads
+386,2026-01-21,Delhi,26,Facebook Ads
+387,2026-01-22,Gurugram,52,Instagram
+388,2026-01-23,Gurugram,37,Instagram
+389,2026-01-24,Delhi,59,Facebook Ads
+390,2026-01-25,Gurugram,52,Facebook Ads
+391,2026-01-26,Delhi,35,Organic
+392,2026-01-27,Ghaziabad,34,Referral
+393,2026-01-28,Ghaziabad,41,Instagram
+394,2026-01-29,Delhi,20,Referral
+395,2026-01-30,Ghaziabad,49,Organic
+396,2026-01-31,Ghaziabad,52,Facebook Ads
+397,2026-02-01,Ghaziabad,55,Referral
+398,2026-02-02,Noida,30,Facebook Ads
+399,2026-02-03,Faridabad,42,Facebook Ads
+400,2026-02-04,Gurugram,26,Google Ads
+401,2026-02-05,Noida,21,Referral
+402,2026-02-06,Ghaziabad,31,Referral
+403,2026-02-07,Delhi,54,Facebook Ads
+404,2026-02-08,Ghaziabad,51,Organic
+405,2026-02-09,Faridabad,28,Google Ads
+406,2026-02-10,Ghaziabad,58,Facebook Ads
+407,2026-02-11,Delhi,20,Instagram
+408,2026-02-12,Faridabad,45,Instagram
+409,2026-02-13,Ghaziabad,46,Google Ads
+410,2026-02-14,Faridabad,26,Organic
+411,2026-02-15,Gurugram,20,Facebook Ads
+412,2026-02-16,Gurugram,42,Referral
+413,2026-02-17,Ghaziabad,51,Google Ads
+414,2026-02-18,Faridabad,29,Organic
+415,2026-02-19,Delhi,59,Referral
+416,2026-02-20,Ghaziabad,26,Instagram
+417,2026-02-21,Gurugram,32,Instagram
+418,2026-02-22,Gurugram,57,Referral
+419,2026-02-23,Ghaziabad,42,Google Ads
+420,2026-02-24,Faridabad,22,Instagram
+421,2026-02-25,Gurugram,28,Facebook Ads
+422,2026-02-26,Faridabad,51,Referral
+423,2026-02-27,Gurugram,41,Referral
+424,2026-02-28,Gurugram,32,Instagram
+425,2026-03-01,Noida,55,Google Ads
+426,2026-03-02,Gurugram,25,Facebook Ads
+427,2026-03-03,Delhi,22,Google Ads
+428,2026-03-04,Ghaziabad,43,Organic
+429,2026-03-05,Ghaziabad,35,Organic
+430,2026-03-06,Faridabad,23,Instagram
+431,2026-03-07,Gurugram,54,Instagram
+432,2026-03-08,Delhi,30,Instagram
+433,2026-03-09,Faridabad,45,Organic
+434,2026-03-10,Noida,22,Google Ads
+435,2026-03-11,Faridabad,30,Google Ads
+436,2026-03-12,Faridabad,34,Instagram
+437,2026-03-13,Gurugram,57,Facebook Ads
+438,2026-03-14,Noida,49,Google Ads
+439,2026-03-15,Faridabad,46,Organic
+440,2026-03-16,Delhi,20,Referral
+441,2026-03-17,Delhi,57,Referral
+442,2026-03-18,Ghaziabad,51,Referral
+443,2026-03-19,Noida,57,Facebook Ads
+444,2026-03-20,Noida,44,Instagram
+445,2026-03-21,Ghaziabad,30,Organic
+446,2026-03-22,Faridabad,50,Facebook Ads
+447,2026-03-23,Noida,23,Organic
+448,2026-03-24,Delhi,41,Organic
+449,2026-03-25,Delhi,36,Instagram
+450,2026-03-26,Gurugram,33,Referral
+451,2026-03-27,Noida,57,Instagram
+452,2026-03-28,Faridabad,45,Facebook Ads
+453,2026-03-29,Ghaziabad,50,Facebook Ads
+454,2026-03-30,Ghaziabad,58,Facebook Ads
+455,2026-03-31,Faridabad,30,Instagram
+456,2026-04-01,Gurugram,42,Organic
+457,2026-04-02,Ghaziabad,59,Organic
+458,2026-04-03,Noida,53,Google Ads
+459,2026-04-04,Gurugram,44,Facebook Ads
+460,2026-04-05,Noida,55,Organic
+461,2026-04-06,Delhi,24,Google Ads
+462,2026-04-07,Gurugram,22,Organic
+463,2026-04-08,Ghaziabad,48,Facebook Ads
+464,2026-04-09,Gurugram,40,Referral
+465,2026-04-10,Gurugram,59,Facebook Ads
+466,2026-04-11,Gurugram,27,Instagram
+467,2026-04-12,Gurugram,49,Organic
+468,2026-04-13,Noida,47,Organic
+469,2026-04-14,Delhi,56,Instagram
+470,2026-04-15,Faridabad,48,Instagram
+471,2026-04-16,Gurugram,35,Referral
+472,2026-04-17,Ghaziabad,53,Organic
+473,2026-04-18,Gurugram,19,Organic
+474,2026-04-19,Ghaziabad,31,Referral
+475,2026-04-20,Noida,30,Google Ads
+476,2026-04-21,Ghaziabad,46,Referral
+477,2026-04-22,Faridabad,29,Facebook Ads
+478,2026-04-23,Delhi,56,Organic
+479,2026-04-24,Ghaziabad,19,Instagram
+480,2026-04-25,Ghaziabad,49,Facebook Ads
+481,2026-04-26,Delhi,30,Organic
+482,2026-04-27,Faridabad,44,Referral
+483,2026-04-28,Gurugram,58,Facebook Ads
+484,2026-04-29,Ghaziabad,34,Organic
+485,2026-04-30,Delhi,57,Google Ads
+486,2026-05-01,Noida,48,Google Ads
+487,2026-05-02,Delhi,51,Instagram
+488,2026-05-03,Noida,41,Organic
+489,2026-05-04,Faridabad,52,Google Ads
+490,2026-05-05,Gurugram,23,Referral
+491,2026-05-06,Delhi,36,Organic
+492,2026-05-07,Ghaziabad,47,Referral
+493,2026-05-08,Faridabad,24,Referral
+494,2026-05-09,Delhi,27,Google Ads
+495,2026-05-10,Ghaziabad,58,Organic
+496,2026-05-11,Delhi,49,Facebook Ads
+497,2026-05-12,Noida,51,Google Ads
+498,2026-05-13,Delhi,45,Google Ads
+499,2026-05-14,Delhi,32,Organic
+500,2026-05-15,Delhi,47,Organic
+501,2026-05-16,Faridabad,54,Referral
+502,2026-05-17,Delhi,46,Organic
+503,2026-05-18,Ghaziabad,39,Referral
+504,2026-05-19,Noida,21,Google Ads
+505,2026-05-20,Noida,37,Instagram
+506,2026-05-21,Delhi,49,Facebook Ads
+507,2026-05-22,Faridabad,53,Google Ads
+508,2026-05-23,Faridabad,21,Organic
+509,2026-05-24,Ghaziabad,44,Facebook Ads
+510,2026-05-25,Delhi,34,Instagram
+511,2026-05-26,Noida,29,Instagram
+512,2026-05-27,Faridabad,39,Referral
+513,2026-05-28,Delhi,34,Facebook Ads
+514,2026-05-29,Faridabad,27,Referral
+515,2026-05-30,Faridabad,18,Google Ads
+516,2026-05-31,Noida,39,Facebook Ads
+517,2026-06-01,Gurugram,43,Google Ads
+518,2026-06-02,Ghaziabad,35,Referral
+519,2026-06-03,Ghaziabad,31,Facebook Ads
+520,2026-06-04,Noida,46,Referral
+521,2026-06-05,Faridabad,29,Facebook Ads
+522,2026-06-06,Delhi,53,Referral
+523,2026-06-07,Faridabad,52,Instagram
+524,2026-06-08,Noida,29,Referral
+525,2026-06-09,Ghaziabad,24,Instagram
+526,2026-06-10,Faridabad,46,Referral
+527,2026-06-11,Ghaziabad,28,Facebook Ads
+528,2026-06-12,Delhi,50,Facebook Ads
+529,2026-06-13,Ghaziabad,23,Facebook Ads
+530,2026-06-14,Ghaziabad,32,Organic
+531,2026-06-15,Gurugram,49,Google Ads
+532,2026-06-16,Gurugram,28,Facebook Ads
+533,2026-06-17,Gurugram,40,Instagram
+534,2026-06-18,Ghaziabad,43,Facebook Ads
+535,2026-06-19,Noida,51,Organic
+536,2026-06-20,Ghaziabad,51,Instagram
+537,2026-06-21,Noida,46,Organic
+538,2026-06-22,Noida,21,Instagram
+539,2026-06-23,Gurugram,34,Referral
+540,2026-06-24,Faridabad,52,Google Ads
+541,2026-06-25,Delhi,30,Google Ads
+542,2026-06-26,Gurugram,58,Organic
+543,2026-06-27,Gurugram,56,Google Ads
+544,2026-06-28,Faridabad,32,Organic
+545,2026-06-29,Delhi,46,Organic
+546,2026-06-30,Ghaziabad,46,Organic
+547,2026-07-01,Ghaziabad,28,Google Ads
+548,2026-07-02,Gurugram,49,Organic
+549,2026-07-03,Delhi,19,Google Ads
+550,2026-07-04,Gurugram,31,Organic
+551,2026-07-05,Noida,37,Facebook Ads
+552,2026-07-06,Gurugram,39,Organic
+553,2026-07-07,Gurugram,28,Instagram
+554,2026-07-08,Ghaziabad,44,Organic
+555,2026-07-09,Ghaziabad,20,Referral
+556,2026-07-10,Ghaziabad,34,Organic
+557,2026-07-11,Noida,45,Instagram
+558,2026-07-12,Ghaziabad,46,Instagram
+559,2026-07-13,Delhi,38,Google Ads
+560,2026-07-14,Faridabad,33,Facebook Ads
+561,2026-07-15,Delhi,54,Organic
+562,2026-07-16,Delhi,37,Google Ads
+563,2026-07-17,Ghaziabad,23,Facebook Ads
+564,2026-07-18,Faridabad,36,Organic
+565,2026-07-19,Faridabad,22,Referral
+566,2026-07-20,Faridabad,20,Organic
+567,2026-07-21,Noida,18,Instagram
+568,2026-07-22,Ghaziabad,55,Instagram
+569,2026-07-23,Faridabad,32,Referral
+570,2026-07-24,Noida,51,Google Ads
+571,2026-07-25,Gurugram,52,Facebook Ads
+572,2026-07-26,Gurugram,42,Organic
+573,2026-07-27,Noida,41,Instagram
+574,2026-07-28,Noida,29,Google Ads
+575,2026-07-29,Ghaziabad,35,Referral
+576,2026-07-30,Ghaziabad,32,Instagram
+577,2026-07-31,Gurugram,33,Referral
+578,2026-08-01,Faridabad,44,Organic
+579,2026-08-02,Gurugram,25,Facebook Ads
+580,2026-08-03,Faridabad,42,Instagram
+581,2026-08-04,Faridabad,34,Instagram
+582,2026-08-05,Ghaziabad,46,Organic
+583,2026-08-06,Delhi,25,Google Ads
+584,2026-08-07,Delhi,32,Facebook Ads
+585,2026-08-08,Noida,44,Instagram
+586,2026-08-09,Ghaziabad,24,Facebook Ads
+587,2026-08-10,Faridabad,20,Instagram
+588,2026-08-11,Delhi,46,Facebook Ads
+589,2026-08-12,Faridabad,41,Referral
+590,2026-08-13,Delhi,20,Instagram
+591,2026-08-14,Delhi,37,Facebook Ads
+592,2026-08-15,Delhi,32,Google Ads
+593,2026-08-16,Ghaziabad,42,Referral
+594,2026-08-17,Gurugram,47,Referral
+595,2026-08-18,Faridabad,31,Google Ads
+596,2026-08-19,Ghaziabad,24,Facebook Ads
+597,2026-08-20,Ghaziabad,34,Organic
+598,2026-08-21,Ghaziabad,37,Google Ads
+599,2026-08-22,Ghaziabad,53,Facebook Ads
+600,2026-08-23,Ghaziabad,26,Google Ads
+601,2026-08-24,Noida,55,Google Ads
+602,2026-08-25,Faridabad,39,Instagram
+603,2026-08-26,Ghaziabad,19,Facebook Ads
+604,2026-08-27,Faridabad,41,Organic
+605,2026-08-28,Noida,25,Instagram
+606,2026-08-29,Noida,28,Google Ads
+607,2026-08-30,Faridabad,30,Google Ads
+608,2026-08-31,Delhi,34,Google Ads
+609,2026-09-01,Gurugram,25,Facebook Ads
+610,2026-09-02,Delhi,38,Facebook Ads
+611,2026-09-03,Delhi,35,Instagram
+612,2026-09-04,Delhi,47,Organic
+613,2026-09-05,Ghaziabad,35,Instagram
+614,2026-09-06,Noida,48,Referral
+615,2026-09-07,Delhi,55,Google Ads
+616,2026-09-08,Noida,49,Google Ads
+617,2026-09-09,Faridabad,28,Google Ads
+618,2026-09-10,Gurugram,42,Instagram
+619,2026-09-11,Faridabad,50,Instagram
+620,2026-09-12,Faridabad,55,Google Ads
+621,2026-09-13,Ghaziabad,58,Instagram
+622,2026-09-14,Gurugram,25,Facebook Ads
+623,2026-09-15,Faridabad,28,Facebook Ads
+624,2026-09-16,Faridabad,39,Instagram
+625,2026-09-17,Gurugram,41,Google Ads
+626,2026-09-18,Gurugram,58,Instagram
+627,2026-09-19,Faridabad,34,Instagram
+628,2026-09-20,Gurugram,29,Instagram
+629,2026-09-21,Faridabad,49,Referral
+630,2026-09-22,Faridabad,32,Facebook Ads
+631,2026-09-23,Ghaziabad,33,Organic
+632,2026-09-24,Delhi,39,Organic
+633,2026-09-25,Faridabad,45,Referral
+634,2026-09-26,Noida,37,Instagram
+635,2026-09-27,Delhi,50,Referral
+636,2026-09-28,Delhi,27,Referral
+637,2026-09-29,Delhi,57,Google Ads
+638,2026-09-30,Ghaziabad,49,Facebook Ads
+639,2026-10-01,Faridabad,50,Organic
+640,2026-10-02,Ghaziabad,19,Instagram
+641,2026-10-03,Faridabad,50,Organic
+642,2026-10-04,Ghaziabad,50,Organic
+643,2026-10-05,Ghaziabad,58,Facebook Ads
+644,2026-10-06,Noida,30,Organic
+645,2026-10-07,Ghaziabad,47,Organic
+646,2026-10-08,Gurugram,50,Referral
+647,2026-10-09,Noida,30,Facebook Ads
+648,2026-10-10,Ghaziabad,43,Google Ads
+649,2026-10-11,Delhi,39,Instagram
+650,2026-10-12,Gurugram,56,Organic
+651,2026-10-13,Gurugram,19,Instagram
+652,2026-10-14,Gurugram,55,Google Ads
+653,2026-10-15,Noida,56,Instagram
+654,2026-10-16,Ghaziabad,43,Google Ads
+655,2026-10-17,Ghaziabad,32,Referral
+656,2026-10-18,Delhi,51,Organic
+657,2026-10-19,Delhi,59,Google Ads
+658,2026-10-20,Gurugram,57,Instagram
+659,2026-10-21,Delhi,28,Organic
+660,2026-10-22,Noida,20,Referral
+661,2026-10-23,Ghaziabad,23,Organic
+662,2026-10-24,Gurugram,26,Google Ads
+663,2026-10-25,Delhi,23,Referral
+664,2026-10-26,Noida,26,Instagram
+665,2026-10-27,Noida,56,Referral
+666,2026-10-28,Delhi,48,Referral
+667,2026-10-29,Ghaziabad,49,Facebook Ads
+668,2026-10-30,Delhi,58,Referral
+669,2026-10-31,Gurugram,29,Referral
+670,2026-11-01,Delhi,25,Organic
+671,2026-11-02,Noida,25,Instagram
+672,2026-11-03,Delhi,45,Organic
+673,2026-11-04,Ghaziabad,37,Organic
+674,2026-11-05,Faridabad,24,Google Ads
+675,2026-11-06,Delhi,28,Organic
+676,2026-11-07,Ghaziabad,37,Facebook Ads
+677,2026-11-08,Ghaziabad,33,Facebook Ads
+678,2026-11-09,Noida,21,Google Ads
+679,2026-11-10,Ghaziabad,23,Instagram
+680,2026-11-11,Ghaziabad,39,Instagram
+681,2026-11-12,Ghaziabad,43,Organic
+682,2026-11-13,Ghaziabad,20,Organic
+683,2026-11-14,Gurugram,58,Organic
+684,2026-11-15,Gurugram,59,Instagram
+685,2026-11-16,Noida,31,Referral
+686,2026-11-17,Delhi,28,Facebook Ads
+687,2026-11-18,Ghaziabad,35,Referral
+688,2026-11-19,Delhi,29,Referral
+689,2026-11-20,Delhi,40,Instagram
+690,2026-11-21,Noida,29,Referral
+691,2026-11-22,Ghaziabad,30,Google Ads
+692,2026-11-23,Ghaziabad,42,Organic
+693,2026-11-24,Faridabad,36,Google Ads
+694,2026-11-25,Delhi,53,Facebook Ads
+695,2026-11-26,Delhi,25,Organic
+696,2026-11-27,Gurugram,46,Referral
+697,2026-11-28,Faridabad,49,Facebook Ads
+698,2026-11-29,Gurugram,35,Organic
+699,2026-11-30,Gurugram,23,Referral
+700,2026-12-01,Gurugram,35,Google Ads
+701,2026-12-02,Noida,36,Organic
+702,2026-12-03,Noida,39,Referral
+703,2026-12-04,Gurugram,54,Google Ads
+704,2026-12-05,Faridabad,49,Facebook Ads
+705,2026-12-06,Delhi,58,Facebook Ads
+706,2026-12-07,Faridabad,20,Facebook Ads
+707,2026-12-08,Ghaziabad,45,Facebook Ads
+708,2026-12-09,Noida,27,Instagram
+709,2026-12-10,Delhi,52,Organic
+710,2026-12-11,Delhi,46,Organic
+711,2026-12-12,Ghaziabad,32,Instagram
+712,2026-12-13,Ghaziabad,50,Referral
+713,2026-12-14,Gurugram,24,Referral
+714,2026-12-15,Noida,29,Facebook Ads
+715,2026-12-16,Noida,47,Google Ads
+716,2026-12-17,Faridabad,38,Referral
+717,2026-12-18,Gurugram,48,Google Ads
+718,2026-12-19,Gurugram,41,Organic
+719,2026-12-20,Gurugram,37,Google Ads
+720,2026-12-21,Gurugram,54,Organic
+721,2026-12-22,Noida,21,Instagram
+722,2026-12-23,Noida,45,Instagram
+723,2026-12-24,Gurugram,37,Facebook Ads
+724,2026-12-25,Faridabad,41,Referral
+725,2026-12-26,Delhi,49,Facebook Ads
+726,2026-12-27,Delhi,58,Organic
+727,2026-12-28,Faridabad,53,Facebook Ads
+728,2026-12-29,Gurugram,51,Google Ads
+729,2026-12-30,Noida,53,Organic
+730,2026-12-31,Delhi,19,Instagram
+731,2027-01-01,Ghaziabad,32,Referral
+732,2027-01-02,Ghaziabad,51,Organic
+733,2027-01-03,Faridabad,53,Organic
+734,2027-01-04,Gurugram,23,Google Ads
+735,2027-01-05,Delhi,56,Referral
+736,2027-01-06,Gurugram,59,Instagram
+737,2027-01-07,Delhi,29,Organic
+738,2027-01-08,Faridabad,20,Organic
+739,2027-01-09,Faridabad,35,Google Ads
+740,2027-01-10,Ghaziabad,57,Facebook Ads
+741,2027-01-11,Gurugram,38,Instagram
+742,2027-01-12,Ghaziabad,32,Referral
+743,2027-01-13,Gurugram,50,Organic
+744,2027-01-14,Ghaziabad,52,Organic
+745,2027-01-15,Noida,43,Instagram
+746,2027-01-16,Noida,25,Facebook Ads
+747,2027-01-17,Noida,53,Organic
+748,2027-01-18,Noida,47,Instagram
+749,2027-01-19,Delhi,40,Google Ads
+750,2027-01-20,Noida,59,Facebook Ads
+751,2027-01-21,Faridabad,31,Referral
+752,2027-01-22,Faridabad,31,Organic
+753,2027-01-23,Delhi,19,Instagram
+754,2027-01-24,Noida,54,Google Ads
+755,2027-01-25,Noida,22,Referral
+756,2027-01-26,Noida,55,Instagram
+757,2027-01-27,Ghaziabad,58,Instagram
+758,2027-01-28,Gurugram,31,Referral
+759,2027-01-29,Ghaziabad,56,Google Ads
+760,2027-01-30,Gurugram,42,Google Ads
+761,2027-01-31,Noida,37,Facebook Ads
+762,2027-02-01,Noida,19,Organic
+763,2027-02-02,Ghaziabad,56,Referral
+764,2027-02-03,Ghaziabad,23,Referral
+765,2027-02-04,Gurugram,34,Referral
+766,2027-02-05,Faridabad,42,Google Ads
+767,2027-02-06,Gurugram,45,Organic
+768,2027-02-07,Ghaziabad,19,Facebook Ads
+769,2027-02-08,Ghaziabad,52,Instagram
+770,2027-02-09,Delhi,54,Instagram
+771,2027-02-10,Ghaziabad,22,Referral
+772,2027-02-11,Delhi,18,Organic
+773,2027-02-12,Faridabad,57,Google Ads
+774,2027-02-13,Gurugram,29,Organic
+775,2027-02-14,Gurugram,53,Organic
+776,2027-02-15,Delhi,40,Google Ads
+777,2027-02-16,Gurugram,48,Referral
+778,2027-02-17,Ghaziabad,28,Organic
+779,2027-02-18,Noida,27,Instagram
+780,2027-02-19,Delhi,20,Google Ads
+781,2027-02-20,Gurugram,31,Facebook Ads
+782,2027-02-21,Delhi,33,Referral
+783,2027-02-22,Delhi,27,Google Ads
+784,2027-02-23,Noida,46,Facebook Ads
+785,2027-02-24,Ghaziabad,27,Facebook Ads
+786,2027-02-25,Delhi,29,Organic
+787,2027-02-26,Gurugram,47,Organic
+788,2027-02-27,Faridabad,58,Organic
+789,2027-02-28,Delhi,18,Google Ads
+790,2027-03-01,Delhi,22,Google Ads
+791,2027-03-02,Noida,37,Referral
+792,2027-03-03,Ghaziabad,25,Organic
+793,2027-03-04,Faridabad,29,Facebook Ads
+794,2027-03-05,Gurugram,18,Instagram
+795,2027-03-06,Faridabad,37,Referral
+796,2027-03-07,Gurugram,45,Google Ads
+797,2027-03-08,Ghaziabad,54,Referral
+798,2027-03-09,Gurugram,54,Referral
+799,2027-03-10,Noida,29,Referral
+800,2027-03-11,Noida,54,Referral
+801,2027-03-12,Noida,45,Instagram
+802,2027-03-13,Noida,32,Organic
+803,2027-03-14,Faridabad,23,Facebook Ads
+804,2027-03-15,Ghaziabad,37,Referral
+805,2027-03-16,Gurugram,31,Referral
+806,2027-03-17,Gurugram,19,Referral
+807,2027-03-18,Noida,26,Organic
+808,2027-03-19,Noida,54,Google Ads
+809,2027-03-20,Delhi,37,Google Ads
+810,2027-03-21,Ghaziabad,43,Instagram
+811,2027-03-22,Faridabad,46,Google Ads
+812,2027-03-23,Gurugram,18,Referral
+813,2027-03-24,Delhi,52,Referral
+814,2027-03-25,Delhi,23,Referral
+815,2027-03-26,Gurugram,54,Instagram
+816,2027-03-27,Faridabad,22,Referral
+817,2027-03-28,Delhi,50,Google Ads
+818,2027-03-29,Delhi,31,Organic
+819,2027-03-30,Ghaziabad,29,Organic
+820,2027-03-31,Faridabad,59,Facebook Ads
+821,2027-04-01,Delhi,37,Google Ads
+822,2027-04-02,Faridabad,41,Referral
+823,2027-04-03,Gurugram,51,Organic
+824,2027-04-04,Noida,42,Google Ads
+825,2027-04-05,Delhi,46,Organic
+826,2027-04-06,Ghaziabad,56,Referral
+827,2027-04-07,Gurugram,48,Organic
+828,2027-04-08,Faridabad,40,Facebook Ads
+829,2027-04-09,Gurugram,55,Facebook Ads
+830,2027-04-10,Delhi,37,Organic
+831,2027-04-11,Faridabad,40,Google Ads
+832,2027-04-12,Noida,33,Google Ads
+833,2027-04-13,Gurugram,59,Google Ads
+834,2027-04-14,Delhi,25,Organic
+835,2027-04-15,Ghaziabad,38,Google Ads
+836,2027-04-16,Faridabad,18,Referral
+837,2027-04-17,Gurugram,25,Facebook Ads
+838,2027-04-18,Gurugram,46,Referral
+839,2027-04-19,Noida,49,Google Ads
+840,2027-04-20,Noida,55,Referral
+841,2027-04-21,Ghaziabad,22,Google Ads
+842,2027-04-22,Ghaziabad,39,Organic
+843,2027-04-23,Delhi,51,Referral
+844,2027-04-24,Delhi,18,Organic
+845,2027-04-25,Ghaziabad,43,Organic
+846,2027-04-26,Ghaziabad,27,Instagram
+847,2027-04-27,Faridabad,47,Google Ads
+848,2027-04-28,Noida,35,Facebook Ads
+849,2027-04-29,Delhi,34,Google Ads
+850,2027-04-30,Noida,43,Facebook Ads
+851,2027-05-01,Noida,25,Google Ads
+852,2027-05-02,Ghaziabad,57,Organic
+853,2027-05-03,Faridabad,29,Referral
+854,2027-05-04,Gurugram,44,Referral
+855,2027-05-05,Faridabad,25,Instagram
+856,2027-05-06,Faridabad,42,Facebook Ads
+857,2027-05-07,Noida,21,Facebook Ads
+858,2027-05-08,Faridabad,50,Facebook Ads
+859,2027-05-09,Delhi,18,Organic
+860,2027-05-10,Noida,36,Facebook Ads
+861,2027-05-11,Delhi,48,Referral
+862,2027-05-12,Gurugram,33,Organic
+863,2027-05-13,Noida,31,Google Ads
+864,2027-05-14,Gurugram,22,Facebook Ads
+865,2027-05-15,Noida,58,Facebook Ads
+866,2027-05-16,Ghaziabad,43,Google Ads
+867,2027-05-17,Faridabad,45,Facebook Ads
+868,2027-05-18,Ghaziabad,19,Google Ads
+869,2027-05-19,Gurugram,23,Organic
+870,2027-05-20,Faridabad,26,Referral
+871,2027-05-21,Noida,50,Google Ads
+872,2027-05-22,Faridabad,58,Instagram
+873,2027-05-23,Delhi,42,Google Ads
+874,2027-05-24,Faridabad,30,Facebook Ads
+875,2027-05-25,Delhi,26,Organic
+876,2027-05-26,Faridabad,30,Organic
+877,2027-05-27,Delhi,48,Google Ads
+878,2027-05-28,Gurugram,58,Referral
+879,2027-05-29,Ghaziabad,28,Instagram
+880,2027-05-30,Noida,21,Organic
+881,2027-05-31,Faridabad,51,Facebook Ads
+882,2027-06-01,Ghaziabad,55,Facebook Ads
+883,2027-06-02,Noida,21,Referral
+884,2027-06-03,Noida,55,Organic
+885,2027-06-04,Delhi,36,Google Ads
+886,2027-06-05,Gurugram,23,Facebook Ads
+887,2027-06-06,Gurugram,51,Referral
+888,2027-06-07,Ghaziabad,35,Organic
+889,2027-06-08,Gurugram,30,Organic
+890,2027-06-09,Faridabad,58,Organic
+891,2027-06-10,Gurugram,40,Organic
+892,2027-06-11,Ghaziabad,36,Organic
+893,2027-06-12,Gurugram,28,Facebook Ads
+894,2027-06-13,Faridabad,18,Referral
+895,2027-06-14,Delhi,41,Organic
+896,2027-06-15,Ghaziabad,24,Instagram
+897,2027-06-16,Delhi,42,Instagram
+898,2027-06-17,Delhi,38,Referral
+899,2027-06-18,Delhi,32,Google Ads
+900,2027-06-19,Noida,18,Google Ads
+901,2027-06-20,Noida,29,Google Ads
+902,2027-06-21,Delhi,24,Instagram
+903,2027-06-22,Ghaziabad,32,Google Ads
+904,2027-06-23,Faridabad,38,Facebook Ads
+905,2027-06-24,Faridabad,36,Organic
+906,2027-06-25,Gurugram,46,Instagram
+907,2027-06-26,Ghaziabad,42,Referral
+908,2027-06-27,Noida,50,Referral
+909,2027-06-28,Delhi,49,Organic
+910,2027-06-29,Gurugram,52,Instagram
+911,2027-06-30,Faridabad,55,Google Ads
+912,2027-07-01,Noida,43,Google Ads
+913,2027-07-02,Noida,28,Facebook Ads
+914,2027-07-03,Delhi,52,Facebook Ads
+915,2027-07-04,Faridabad,25,Google Ads
+916,2027-07-05,Ghaziabad,31,Referral
+917,2027-07-06,Noida,27,Referral
+918,2027-07-07,Delhi,19,Facebook Ads
+919,2027-07-08,Ghaziabad,26,Organic
+920,2027-07-09,Faridabad,20,Google Ads
+921,2027-07-10,Noida,38,Facebook Ads
+922,2027-07-11,Ghaziabad,43,Facebook Ads
+923,2027-07-12,Ghaziabad,25,Google Ads
+924,2027-07-13,Ghaziabad,19,Google Ads
+925,2027-07-14,Noida,23,Referral
+926,2027-07-15,Noida,45,Organic
+927,2027-07-16,Gurugram,46,Organic
+928,2027-07-17,Faridabad,43,Google Ads
+929,2027-07-18,Delhi,42,Instagram
+930,2027-07-19,Ghaziabad,29,Facebook Ads
+931,2027-07-20,Gurugram,22,Facebook Ads
+932,2027-07-21,Delhi,51,Google Ads
+933,2027-07-22,Gurugram,54,Instagram
+934,2027-07-23,Noida,32,Referral
+935,2027-07-24,Ghaziabad,53,Google Ads
+936,2027-07-25,Delhi,32,Google Ads
+937,2027-07-26,Delhi,40,Facebook Ads
+938,2027-07-27,Delhi,23,Google Ads
+939,2027-07-28,Delhi,38,Google Ads
+940,2027-07-29,Delhi,40,Google Ads
+941,2027-07-30,Gurugram,33,Facebook Ads
+942,2027-07-31,Ghaziabad,32,Referral
+943,2027-08-01,Noida,42,Referral
+944,2027-08-02,Noida,53,Google Ads
+945,2027-08-03,Noida,28,Facebook Ads
+946,2027-08-04,Noida,32,Referral
+947,2027-08-05,Gurugram,21,Referral
+948,2027-08-06,Faridabad,38,Referral
+949,2027-08-07,Ghaziabad,30,Facebook Ads
+950,2027-08-08,Delhi,39,Facebook Ads
+951,2027-08-09,Faridabad,36,Google Ads
+952,2027-08-10,Noida,51,Organic
+953,2027-08-11,Faridabad,31,Referral
+954,2027-08-12,Ghaziabad,21,Organic
+955,2027-08-13,Delhi,44,Facebook Ads
+956,2027-08-14,Delhi,46,Facebook Ads
+957,2027-08-15,Ghaziabad,45,Facebook Ads
+958,2027-08-16,Ghaziabad,52,Organic
+959,2027-08-17,Noida,25,Facebook Ads
+960,2027-08-18,Delhi,33,Google Ads
+961,2027-08-19,Faridabad,59,Facebook Ads
+962,2027-08-20,Gurugram,53,Instagram
+963,2027-08-21,Gurugram,47,Organic
+964,2027-08-22,Ghaziabad,35,Instagram
+965,2027-08-23,Noida,19,Facebook Ads
+966,2027-08-24,Gurugram,30,Google Ads
+967,2027-08-25,Delhi,21,Referral
+968,2027-08-26,Ghaziabad,43,Facebook Ads
+969,2027-08-27,Faridabad,42,Google Ads
+970,2027-08-28,Ghaziabad,47,Organic
+971,2027-08-29,Faridabad,28,Instagram
+972,2027-08-30,Ghaziabad,24,Instagram
+973,2027-08-31,Ghaziabad,48,Instagram
+974,2027-09-01,Ghaziabad,27,Organic
+975,2027-09-02,Faridabad,56,Google Ads
+976,2027-09-03,Faridabad,30,Organic
+977,2027-09-04,Ghaziabad,48,Instagram
+978,2027-09-05,Gurugram,24,Facebook Ads
+979,2027-09-06,Noida,59,Referral
+980,2027-09-07,Noida,59,Organic
+981,2027-09-08,Noida,53,Organic
+982,2027-09-09,Faridabad,37,Google Ads
+983,2027-09-10,Faridabad,21,Google Ads
+984,2027-09-11,Gurugram,24,Organic
+985,2027-09-12,Noida,18,Instagram
+986,2027-09-13,Noida,59,Referral
+987,2027-09-14,Ghaziabad,30,Google Ads
+988,2027-09-15,Faridabad,39,Instagram
+989,2027-09-16,Noida,38,Facebook Ads
+990,2027-09-17,Gurugram,39,Google Ads
+991,2027-09-18,Gurugram,45,Instagram
+992,2027-09-19,Noida,26,Instagram
+993,2027-09-20,Faridabad,43,Referral
+994,2027-09-21,Gurugram,26,Referral
+995,2027-09-22,Ghaziabad,32,Facebook Ads
+996,2027-09-23,Gurugram,27,Instagram
+997,2027-09-24,Delhi,41,Instagram
+998,2027-09-25,Delhi,59,Referral
+999,2027-09-26,Faridabad,25,Google Ads
+1000,2027-09-27,Noida,41,Google Ads
